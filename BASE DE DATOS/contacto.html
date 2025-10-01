@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Mi Tienda</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Contacto</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Solicita un producto</h2>
+    <form action="https://formspree.io/f/xwprbkbj" method="POST" class="formulario">
+      <label>Nombre:<br>
+        <input type="text" name="nombre" required>
+      </label><br><br>
+
+      <label>Correo:<br>
+        <input type="email" name="correo" required>
+      </label><br><br>
+
+      <label>Producto que deseas:<br>
+        <input type="text" name="producto" required>
+      </label><br><br>
+
+      <label>Mensaje:<br>
+        <textarea name="mensaje"></textarea>
+      </label><br><br>
+
+      <button type="submit">Enviar Solicitud</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Tienda Electrónica</p>
+  </footer>
+</body>
+</html>
